@@ -1,0 +1,7 @@
+{
+  "tool_name": "Bash",
+  "tool_input_preview": "{\"command\":\"cd /Users/seongin/Desktop && npx create-expo-app@latest login-manager --template blank-typescript 2>&1\",\"timeout\":120000,\"description\":\"Create Expo project with TypeScript template\"}",
+  "error": "Exit code 1\nCreating an Expo project using the blank-typescript template.\n\nThe directory login-manager has files that might be overwritten:\n\n  .omc\n\nTry using a new directory name, or moving these files.",
+  "timestamp": "2026-04-02T01:39:52.061Z",
+  "retry_count": 1
+}
